@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+*.xcodeproj
+DerivedData/
+Resources/Assets.car
+Resources/AppIcon.icns
+.DS_Store
+.env
+.env.*
+!.env.example
+.forgedeck/
+.agents/
+.claude/
+
