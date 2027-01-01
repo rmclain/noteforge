@@ -19,6 +19,10 @@ A fast, native macOS Markdown **viewer** (default) and **editor** written in Swi
 ## Build & Run
 
 ```bash
+# Clone the repository
+git clone https://github.com/rmclain/noteforge.git
+cd noteforge
+
 # Release build and install to ~/Applications/NoteForge.app
 ./build.sh
 
@@ -34,6 +38,8 @@ A fast, native macOS Markdown **viewer** (default) and **editor** written in Swi
 # Print app version
 ~/Applications/NoteForge.app/Contents/MacOS/NoteForge --version
 ```
+
+`build.sh` automatically signs the app with an available Apple Development certificate (or set `SIGN_IDENTITY` to choose one), falling back to ad-hoc signing for local use.
 
 ## Test & Verify
 
@@ -60,3 +66,8 @@ swift tools/check-layout.swift /tmp/NoteForge-shots/*-layout.json
 - `Tests/NoteForgeKitTests/` — Swift Testing unit tests
 - `Icon/AppIcon.icon/` — Liquid Glass macOS app icon compiled via `tools/make_icon.sh`
 - `build.sh` — Compiles, bundles SPM resources and icon, signs, and installs `~/Applications/NoteForge.app`
+- `tools/` — Self-test (`selftest.sh`), visual snapshot (`snap.sh`), layout checks (`grid-lint.sh`, `check-layout.swift`), and icon build/review scripts (`make_icon.sh`, `icon_review.sh`)
+
+## License
+
+NoteForge is released under the [MIT License](LICENSE).
